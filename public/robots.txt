@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://car-simulator-da87ccd7.zappy5.app/sitemap.xml
