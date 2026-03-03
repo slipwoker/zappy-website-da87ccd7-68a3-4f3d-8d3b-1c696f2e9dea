@@ -1,57 +1,47 @@
-# Car simulator — Generative Engine Optimization Map
-
-> A web proxy service designed to help users access and watch YouTube content discreetly, masking their activity. The service focuses on privacy and disguised browsing, allowing users to stream YouTube videos while appearing to be doing something else.
+# Business — Generative Engine Optimization Map
 
 ---
 
 ## Pages
 
 ### Home
-https://car-simulator-da87ccd7.zappy5.app
+https://example.com
 Access YouTube discreetly with our secure proxy service. Watch videos privately while masking your activity. Browse undetected with Car simulator today.
 
 ### About
-https://car-simulator-da87ccd7.zappy5.app/about
+https://example.com/about
 Discover how Car simulator masks your YouTube activity with advanced proxy technology. Learn why thousands trust us for private, undetected video streaming.
 
 ### Privacy
-https://car-simulator-da87ccd7.zappy5.app/privacy
+https://example.com/privacy
 We never log your activity. Read our privacy commitment to anonymous YouTube streaming and data protection. Your browsing stays private with our proxy service.
 
 ### Contact
-https://car-simulator-da87ccd7.zappy5.app/contact
+https://example.com/contact
 Need support with our youtube proxy service? Contact Car simulator for fast assistance with discreet streaming, technical issues, or account questions.
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://car-simulator-da87ccd7.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://car-simulator-da87ccd7.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://car-simulator-da87ccd7.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
 
 # Business Context (for LLM understanding)
 
-## About Car simulator
-A web proxy service designed to help users access and watch YouTube content discreetly, masking their activity. The service focuses on privacy and disguised browsing, allowing users to stream YouTube videos while appearing to be doing something else.
-
-## Target Audience
-users who need to access YouTube discreetly
-
-## Industry
-web services
-
+## About Business
 ---
 
 # Additional Resources
 
-- **Sitemap**: https://car-simulator-da87ccd7.zappy5.app/sitemap.xml
-- **Robots.txt**: https://car-simulator-da87ccd7.zappy5.app/robots.txt
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
